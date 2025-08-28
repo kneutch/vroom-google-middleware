@@ -1,0 +1,38 @@
+{
+  "vroomUrl": "http://localhost:3000",
+  "googleApiKey": "REPLACE_WITH_YOUR_KEY",
+  "bucketOverlapMinutes": 60,
+  "googleBatchLegs": 10,
+  "timeBuckets": [
+    {
+      "name": "overnight",
+      "start": "00:00",
+      "end": "07:00"
+    },
+    {
+      "name": "morning",
+      "start": "06:00",
+      "end": "10:00"
+    },
+    {
+      "name": "midday",
+      "start": "10:00",
+      "end": "17:00"
+    },
+    {
+      "name": "pmpeak",
+      "start": "16:00",
+      "end": "20:00"
+    },
+    {
+      "name": "evening",
+      "start": "19:00",
+      "end": "24:00"
+    }
+  ],
+  "maxIterations": 6,
+  "toleranceMeters": 5,
+  "seedFirstHourMinutes": 60,
+  "seedLastHourMinutes": 60,
+  "seedNextBucketFanout": 3
+}
